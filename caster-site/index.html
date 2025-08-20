@@ -1044,29 +1044,29 @@
             { diameter: 400, size: "16寸", loadRange: [250, 7500], height: 560 }
         ];
         
-        // 支架系列数据（包含图片URL）
+        // 支架系列数据（改为使用本地图片，避免跨域导致截图缺图）
         const bracketSeries = [
-            { series: "K91", loadRange: [10000, Infinity], desc: "超重型工业脚轮支架", imageUrl: "https://pic1.imgdb.cn/item/687860aa58cb8da5c8bc4ee7.jpg" },
-            { series: "R91", loadRange: [10000, Infinity], desc: "超重型工业脚轮支架", imageUrl: "https://pic1.imgdb.cn/item/687860aa58cb8da5c8bc4ee7.jpg" },
-            { series: "K90", loadRange: [3000, 10000], desc: "重型工业脚轮支架", imageUrl: "https://pic1.imgdb.cn/item/687860a058cb8da5c8bc4e81.jpg" },
-            { series: "R90", loadRange: [3000, 10000], desc: "重型工业脚轮支架", imageUrl: "https://pic1.imgdb.cn/item/687860c958cb8da5c8bc506b.jpg" },
-            { series: "K88", loadRange: [2000, 5000], desc: "工业级脚轮支架", imageUrl: "https://pic1.imgdb.cn/item/6878609858cb8da5c8bc4e2b.jpg" },
-            { series: "R88", loadRange: [2000, 5000], desc: "工业级脚轮支架", imageUrl: "https://pic1.imgdb.cn/item/6878609858cb8da5c8bc4e2b.jpg" },
-            { series: "K80", loadRange: [1000, 3300], desc: "中型工业脚轮支架", imageUrl: "https://pic1.imgdb.cn/item/6878608d58cb8da5c8bc4daa.jpg" },
-            { series: "R80", loadRange: [1000, 3300], desc: "中型工业脚轮支架", imageUrl: "https://pic1.imgdb.cn/item/6878608d58cb8da5c8bc4daa.jpg" },
-            { series: "81", loadRange: [600, 1800], desc: "通用工业脚轮支架", imageUrl: "https://pic1.imgdb.cn/item/6878607858cb8da5c8bc4cb3.jpg" },
-            { series: "80", loadRange: [600, 1800], desc: "通用工业脚轮支架", imageUrl: "https://pic1.imgdb.cn/item/6878606f58cb8da5c8bc4c73.jpg" },
-            { series: "69", loadRange: [450, 800], desc: "中型商用脚轮支架", imageUrl: "https://pic1.imgdb.cn/item/6878606758cb8da5c8bc4c26.jpg" },
-            { series: "68", loadRange: [450, 800], desc: "中型商用脚轮支架", imageUrl: "https://pic1.imgdb.cn/item/6878605e58cb8da5c8bc4bc3.jpg" },
-            { series: "K63", loadRange: [100, 550], desc: "轻型工业脚轮支架", imageUrl: "https://pic1.imgdb.cn/item/6878608558cb8da5c8bc4d45.jpg" },
-            { series: "R63", loadRange: [100, 550], desc: "轻型工业脚轮支架", imageUrl: "https://pic1.imgdb.cn/item/687860bc58cb8da5c8bc4fc2.jpg" },
-            { series: "N63", loadRange: [100, 550], desc: "轻型工业脚轮支架", imageUrl: "https://pic1.imgdb.cn/item/687860b658cb8da5c8bc4f63.jpg" },
-            { series: "51", loadRange: [25, 135], desc: "轻型商用脚轮支架", imageUrl: "https://pic1.imgdb.cn/item/6878604558cb8da5c8bc4aed.jpg" },
-            { series: "56", loadRange: [25, 135], desc: "轻型商用脚轮支架", imageUrl: "https://pic1.imgdb.cn/item/6878605558cb8da5c8bc4b7b.jpg" },
-            { series: "46", loadRange: [25, 135], desc: "轻型商用脚轮支架", imageUrl: "https://pic1.imgdb.cn/item/6878603c58cb8da5c8bc4ab9.jpg" },
-            { series: "42", loadRange: [25, 135], desc: "轻型商用脚轮支架", imageUrl: "https://pic1.imgdb.cn/item/6878602c58cb8da5c8bc4a31.jpg" },
-            { series: "33", loadRange: [25, 135], desc: "轻型商用脚轮支架", imageUrl: "https://pic1.imgdb.cn/item/6878601858cb8da5c8bc498d.jpg" },
-            { series: "30", loadRange: [25, 135], desc: "轻型商用脚轮支架", imageUrl: "https://pic1.imgdb.cn/item/6878600858cb8da5c8bc4907.jpg" }
+            { series: "K91", loadRange: [10000, Infinity], desc: "超重型工业脚轮支架", imageUrl: "../K91系列产品图片.JPG" },
+            { series: "R91", loadRange: [10000, Infinity], desc: "超重型工业脚轮支架", imageUrl: "../K91系列产品图片.JPG" },
+            { series: "K90", loadRange: [3000, 10000], desc: "重型工业脚轮支架", imageUrl: "../K90系列产品图片.JPG" },
+            { series: "R90", loadRange: [3000, 10000], desc: "重型工业脚轮支架", imageUrl: "../R90系列产品图片.JPG" },
+            { series: "K88", loadRange: [2000, 5000], desc: "工业级脚轮支架", imageUrl: "../K88系列产品图片.JPG" },
+            { series: "R88", loadRange: [2000, 5000], desc: "工业级脚轮支架", imageUrl: "../K88系列产品图片.JPG" },
+            { series: "K80", loadRange: [1000, 3300], desc: "中型工业脚轮支架", imageUrl: "../K80系列产品图片.JPG" },
+            { series: "R80", loadRange: [1000, 3300], desc: "中型工业脚轮支架", imageUrl: "../K80系列产品图片.JPG" },
+            { series: "81", loadRange: [600, 1800], desc: "通用工业脚轮支架", imageUrl: "../81系列产品图片.JPG" },
+            { series: "80", loadRange: [600, 1800], desc: "通用工业脚轮支架", imageUrl: "../80系列产品图片.JPG" },
+            { series: "69", loadRange: [450, 800], desc: "中型商用脚轮支架", imageUrl: "../69系列产品图片.JPG" },
+            { series: "68", loadRange: [450, 800], desc: "中型商用脚轮支架", imageUrl: "../68系列产品图片.JPG" },
+            { series: "K63", loadRange: [100, 550], desc: "轻型工业脚轮支架", imageUrl: "../K63系列产品图片.JPG" },
+            { series: "R63", loadRange: [100, 550], desc: "轻型工业脚轮支架", imageUrl: "../R63系列产品图片.JPG" },
+            { series: "N63", loadRange: [100, 550], desc: "轻型工业脚轮支架", imageUrl: "../N63系列产品图片.JPG" },
+            { series: "51", loadRange: [25, 135], desc: "轻型商用脚轮支架", imageUrl: "../51系列产品图片.JPG" },
+            { series: "56", loadRange: [25, 135], desc: "轻型商用脚轮支架", imageUrl: "../56系列产品图片.JPG" },
+            { series: "46", loadRange: [25, 135], desc: "轻型商用脚轮支架", imageUrl: "../46系列产品图片.JPG" },
+            { series: "42", loadRange: [25, 135], desc: "轻型商用脚轮支架", imageUrl: "../42系列产品图片.JPG" },
+            { series: "33", loadRange: [25, 135], desc: "轻型商用脚轮支架", imageUrl: "../33系列产品图片.JPG" },
+            { series: "30", loadRange: [25, 135], desc: "轻型商用脚轮支架", imageUrl: "../30系列产品图片.JPG" }
         ];
         
         // 材质数据（包含详细的属性信息）
@@ -1816,7 +1816,7 @@
                 }
 
                 schemeCard.innerHTML = `
-                    <img src="${imageSrc}" alt="${schemeNames[index]}产品图" style="width:100%; height:180px; object-fit:cover; border-radius:8px; margin-bottom:15px;" onerror="this.src='product_images/default.jpg';">
+                    <img src="${imageSrc}" alt="${schemeNames[index]}产品图" crossorigin="anonymous" style="width:100%; height:180px; object-fit:cover; border-radius:8px; margin-bottom:15px;" onerror="this.src='product_images/default.jpg';">
                     <h3>${schemeNames[index]}</h3>
                     <p style="color: #4a5568; margin-bottom: 12px; font-size: 0.9rem;">${schemeDescriptions[index]}</p>
                     <div class="scheme-content">
@@ -1902,11 +1902,29 @@
         // 生成图片按钮事件
         document.getElementById('generate-btn').addEventListener('click', function() {
             const container = document.getElementById('full-container');
+            // 等待图片加载完成，避免截图缺图
+            function waitImagesLoaded(container){
+                const imgs = Array.from(container.querySelectorAll('img'));
+                imgs.forEach(img => {
+                    if (!img.hasAttribute('crossorigin')) img.setAttribute('crossorigin', 'anonymous');
+                });
+                return Promise.all(imgs.map(img => new Promise(resolve => {
+                    if (img.complete && img.naturalWidth > 0) return resolve();
+                    const onLoad = () => { cleanup(); resolve(); };
+                    const onError = () => { cleanup(); resolve(); };
+                    function cleanup(){
+                        img.removeEventListener('load', onLoad);
+                        img.removeEventListener('error', onError);
+                    }
+                    img.addEventListener('load', onLoad);
+                    img.addEventListener('error', onError);
+                })));
+            }
             
-            html2canvas(container, {
+            waitImagesLoaded(container).then(() => html2canvas(container, {
                 scale: 2,
                 useCORS: true
-            }).then(canvas => {
+            })).then(canvas => {
                 const imgData = canvas.toDataURL('image/png');
                 
                 // 创建下载链接

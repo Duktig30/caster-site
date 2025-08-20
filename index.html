@@ -1097,31 +1097,29 @@
         // 允许的轮径数组，供推荐方案判断用
         const allowedDiameters = wheelSizes.map(ws => ws.diameter);
         
-        // 支架系列数据（包含图片URL）
+        // 支架系列数据（使用本地图片以避免跨域导致截图缺图）
         const bracketSeries = [
-            { series: "K91", loadRange: [10000, Infinity], desc: "超重型工业脚轮支架", imageUrl: "https://pic1.imgdb.cn/item/687860aa58cb8da5c8bc4ee7.jpg" },
-            { series: "K90", loadRange: [3000, 10000], desc: "重型工业脚轮支架", imageUrl: "https://pic1.imgdb.cn/item/687860a058cb8da5c8bc4e81.jpg" },
-            { series: "R90", loadRange: [3000, 10000], desc: "重型工业脚轮支架", imageUrl: "https://pic1.imgdb.cn/item/687860c958cb8da5c8bc506b.jpg" },
-            { series: "K88", loadRange: [2000, 5000], desc: "工业级脚轮支架", imageUrl: "https://pic1.imgdb.cn/item/6878609858cb8da5c8bc4e2b.jpg" },
-            { series: "R88", loadRange: [2000, 5000], desc: "工业级脚轮支架", imageUrl: "https://pic1.imgdb.cn/item/6878609858cb8da5c8bc4e2b.jpg" },
-            { series: "K80", loadRange: [1000, 3300], desc: "中型工业脚轮支架", imageUrl: "https://pic1.imgdb.cn/item/6878608d58cb8da5c8bc4daa.jpg" },
-            { series: "R80", loadRange: [1000, 3300], desc: "中型工业脚轮支架", imageUrl: "https://pic1.imgdb.cn/item/6878608d58cb8da5c8bc4daa.jpg" },
-            { series: "81", loadRange: [600, 1800], desc: "通用工业脚轮支架", imageUrl: "https://pic1.imgdb.cn/item/6878607858cb8da5c8bc4cb3.jpg" },
-            { series: "80", loadRange: [600, 1800], desc: "通用工业脚轮支架", imageUrl: "https://pic1.imgdb.cn/item/6878606f58cb8da5c8bc4c73.jpg" },
-            { series: "69", loadRange: [450, 800], desc: "中型商用脚轮支架", imageUrl: "https://pic1.imgdb.cn/item/6878606758cb8da5c8bc4c26.jpg" },
-            { series: "68", loadRange: [450, 800], desc: "中型商用脚轮支架", imageUrl: "https://pic1.imgdb.cn/item/6878605e58cb8da5c8bc4bc3.jpg" },
-            { series: "K63", loadRange: [100, 550], desc: "轻型工业脚轮支架", imageUrl: "https://pic1.imgdb.cn/item/6878608558cb8da5c8bc4d45.jpg" },
-            { series: "R63", loadRange: [100, 550], desc: "轻型工业脚轮支架", imageUrl: "https://pic1.imgdb.cn/item/687860bc58cb8da5c8bc4fc2.jpg" },
-            { series: "N63", loadRange: [100, 550], desc: "轻型工业脚轮支架", imageUrl: "https://pic1.imgdb.cn/item/687860b658cb8da5c8bc4f63.jpg" },
-            { series: "51", loadRange: [25, 135], desc: "轻型商用脚轮支架", imageUrl: "https://pic1.imgdb.cn/item/6878604558cb8da5c8bc4aed.jpg" },
-            { series: "56", loadRange: [25, 135], desc: "轻型商用脚轮支架", imageUrl: "https://pic1.imgdb.cn/item/6878605558cb8da5c8bc4b7b.jpg" },
-            { series: "46", loadRange: [25, 135], desc: "轻型商用脚轮支架", imageUrl: "https://pic1.imgdb.cn/item/6878603c58cb8da5c8bc4ab9.jpg" },
-            { series: "42", loadRange: [25, 135], desc: "轻型商用脚轮支架", imageUrl: "https://pic1.imgdb.cn/item/6878602c58cb8da5c8bc4a31.jpg" },
-            { series: "33", loadRange: [25, 135], desc: "轻型商用脚轮支架", imageUrl: "https://pic1.imgdb.cn/item/6878601858cb8da5c8bc498d.jpg" },
-            { series: "30", loadRange: [25, 135], desc: "轻型商用脚轮支架", imageUrl: "https://pic1.imgdb.cn/item/6878600858cb8da5c8bc4907.jpg" },
-            { series: "N63", loadRange: [100, 550], desc: "轻型工业脚轮支架", imageUrl: "product_images/N63.jpg" },
-            { series: "K63", loadRange: [100, 550], desc: "轻型工业脚轮支架", imageUrl: "product_images/K63.jpg" },
-            { series: "63", loadRange: [100, 550], desc: "轻型工业脚轮支架", imageUrl: "https://pic1.imgdb.cn/item/687b65f558cb8da5c8c712c4.jpg" }
+            { series: "K91", loadRange: [10000, Infinity], desc: "超重型工业脚轮支架", imageUrl: "K91系列产品图片.JPG" },
+            { series: "K90", loadRange: [3000, 10000], desc: "重型工业脚轮支架", imageUrl: "K90系列产品图片.JPG" },
+            { series: "R90", loadRange: [3000, 10000], desc: "重型工业脚轮支架", imageUrl: "R90系列产品图片.JPG" },
+            { series: "K88", loadRange: [2000, 5000], desc: "工业级脚轮支架", imageUrl: "K88系列产品图片.JPG" },
+            { series: "R88", loadRange: [2000, 5000], desc: "工业级脚轮支架", imageUrl: "K88系列产品图片.JPG" },
+            { series: "K80", loadRange: [1000, 3300], desc: "中型工业脚轮支架", imageUrl: "K80系列产品图片.JPG" },
+            { series: "R80", loadRange: [1000, 3300], desc: "中型工业脚轮支架", imageUrl: "K80系列产品图片.JPG" },
+            { series: "81", loadRange: [600, 1800], desc: "通用工业脚轮支架", imageUrl: "81系列产品图片.JPG" },
+            { series: "80", loadRange: [600, 1800], desc: "通用工业脚轮支架", imageUrl: "80系列产品图片.JPG" },
+            { series: "69", loadRange: [450, 800], desc: "中型商用脚轮支架", imageUrl: "69系列产品图片.JPG" },
+            { series: "68", loadRange: [450, 800], desc: "中型商用脚轮支架", imageUrl: "68系列产品图片.JPG" },
+            { series: "K63", loadRange: [100, 550], desc: "轻型工业脚轮支架", imageUrl: "K63系列产品图片.JPG" },
+            { series: "R63", loadRange: [100, 550], desc: "轻型工业脚轮支架", imageUrl: "R63系列产品图片.JPG" },
+            { series: "N63", loadRange: [100, 550], desc: "轻型工业脚轮支架", imageUrl: "N63系列产品图片.JPG" },
+            { series: "63", loadRange: [100, 550], desc: "轻型工业脚轮支架", imageUrl: "K63系列产品图片.JPG" },
+            { series: "51", loadRange: [25, 135], desc: "轻型商用脚轮支架", imageUrl: "51系列产品图片.JPG" },
+            { series: "56", loadRange: [25, 135], desc: "轻型商用脚轮支架", imageUrl: "56系列产品图片.JPG" },
+            { series: "46", loadRange: [25, 135], desc: "轻型商用脚轮支架", imageUrl: "46系列产品图片.JPG" },
+            { series: "42", loadRange: [25, 135], desc: "轻型商用脚轮支架", imageUrl: "42系列产品图片.JPG" },
+            { series: "33", loadRange: [25, 135], desc: "轻型商用脚轮支架", imageUrl: "33系列产品图片.JPG" },
+            { series: "30", loadRange: [25, 135], desc: "轻型商用脚轮支架", imageUrl: "30系列产品图片.JPG" }
         ];
         
         // 材质数据（包含详细的属性信息）
@@ -1956,9 +1954,9 @@
                 let main3DLink = bracket3DLinks[mainImgSeries] || '';
                 schemeCard.innerHTML = `
                     <div style=\"position:relative;text-align:center;margin-bottom:10px;\">
-                        <img id=\"main-img-${index}\" src=\"${mainImgUrl}\" alt=\"主产品图\" style=\"width:180px;max-width:220px;height:120px;object-fit:cover;border-radius:8px;box-shadow:0 2px 8px #eee;margin:0 10px;cursor:pointer;\">
+                        <img id=\"main-img-${index}\" src=\"${mainImgUrl}\" alt=\"主产品图\" crossorigin=\"anonymous\" style=\"width:180px;max-width:220px;height:120px;object-fit:cover;border-radius:8px;box-shadow:0 2px 8px #eee;margin:0 10px;cursor:pointer;\">
                         ${main3DLink ? `<a href=\"${main3DLink}\" class=\"main-3d-link\" target=\"_blank\" style=\"display:inline-block;margin-left:8px;vertical-align:middle;\"><i class=\"fas fa-cube\"></i> 3D模型</a>` : `<a class=\"main-3d-link\" style=\"display:none\"></a>`}
-                        <img src=\"${logoUrl}\" alt=\"logo水印\" style=\"position:absolute;right:8px;bottom:calc(8px + 5cm);transform:rotate(180deg) scaleX(-1);width:90px;height:40px;opacity:0.18;z-index:2;pointer-events:none;user-select:none;\">
+                        <img src=\"${logoUrl}\" alt=\"logo水印\" crossorigin=\"anonymous\" style=\"position:absolute;right:8px;bottom:calc(8px + 5cm);transform:rotate(180deg) scaleX(-1);width:90px;height:40px;opacity:0.18;z-index:2;pointer-events:none;user-select:none;\">
                     </div>
                     <h3 style=\"display:flex;align-items:center;justify-content:space-between;\">${schemeNames[index]}
                     </h3>
@@ -2082,6 +2080,28 @@
         document.getElementById('generate-btn').addEventListener('click', function() {
             // 只截取推荐方案区域
             const resultSection = document.querySelector('.result-section');
+            // 等待区域内所有图片加载完成，避免截图缺图
+            function waitImagesLoaded(container){
+                const imgs = Array.from(container.querySelectorAll('img'));
+                imgs.forEach(img => {
+                    // 为所有图片设置跨域属性（同源也无害）
+                    if (!img.hasAttribute('crossorigin')) {
+                        img.setAttribute('crossorigin', 'anonymous');
+                    }
+                });
+                const promises = imgs.map(img => new Promise(resolve => {
+                    if (img.complete && img.naturalWidth > 0) return resolve();
+                    const onLoad = () => { cleanup(); resolve(); };
+                    const onError = () => { cleanup(); resolve(); };
+                    function cleanup(){
+                        img.removeEventListener('load', onLoad);
+                        img.removeEventListener('error', onError);
+                    }
+                    img.addEventListener('load', onLoad);
+                    img.addEventListener('error', onError);
+                }));
+                return Promise.all(promises);
+            }
             // 1. 强制所有方案卡片内logo水印（img[alt='logo水印']）全显且不透明
             const logoImgs = Array.from(resultSection.querySelectorAll("img[alt='logo水印']"));
             // 记录原样式
@@ -2110,6 +2130,7 @@
             ];
             positions.forEach((pos, i) => {
                 const img = document.createElement('img');
+                img.crossOrigin = 'anonymous';
                 img.src = logoUrl;
                 img.alt = 'logo水印';
                 img.style.position = 'absolute';
@@ -2127,10 +2148,10 @@
                 watermarks.push(img);
             });
             // 3. 截图
-            html2canvas(resultSection, {
+            waitImagesLoaded(resultSection).then(() => html2canvas(resultSection, {
                 scale: 2,
                 useCORS: true
-            }).then(canvas => {
+            })).then(canvas => {
                 // 4. 移除额外水印logo
                 watermarks.forEach(img => img.remove());
                 // 5. 还原所有logo水印样式
